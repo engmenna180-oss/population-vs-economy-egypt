@@ -16,7 +16,6 @@ An interactive Power BI project exploring population trends and their relationsh
 
 ## Report pages
 1. **Home** — comparative landing page for the report.
-2. ![Home Page](Screenshot 2026-12-14 122001.png)
 4. **Population Overview** — Egypt's population, population growth, fertility, urbanization, and life expectancy trends.
 5. **Economic Overview** — economic indicators and cross-country comparisons, including GDP growth, GNI, inflation, and unemployment.
 6. **Population vs Economics** — relationships between demographic and economic indicators, including correlation views and detailed country data.
